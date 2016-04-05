@@ -29,7 +29,7 @@ Install python requirements:
 ``` 
 > For some random reason, in some situations **pip** doesn't find 
 > the version that satisfies the requirements on *requirements.txt*. It's a known issue,
-> and we're working to solve that. __The recommended workaround if it happen to you is to install item
+> and we're working to solve that. __The recommended workaround is to install item
 > by item manually__
 
 ## Next steps
