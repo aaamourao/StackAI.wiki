@@ -12,34 +12,10 @@ So far, the goals for v1.0.0 are:
 * Predict if a post is going to be blocked or removed
 
 
-## User installation
-
-Under development...
-
-## Dev setup
-
-First, check if you have *mysql* and *virtualenv* installed on your computer.
-
-Clone our repo:
-
-```
-    git clone https://github.com/aaamourao/StackAI.git
-```
-
-Create a virtual enviroment:
-
-```
-    cd StackAI
-    virtualenv --distribute venv
-```
-
-Install python requirements:
-
-```
-   pip install requirements.txt
-``` 
-## Project road map: changelog
-
-### Current version: 0.0.1
-
-### Features under development
+## Summary 
+1. User installation
+* [Dev setup](https://github.com/aaamourao/StackAI/wiki/dev-setup)
+* Changelog
+  * Versions
+  * Road Map
+* Features under development
