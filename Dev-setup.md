@@ -1,6 +1,6 @@
 ## Dev setup
 
-First, check if you have *mysql* and *virtualenv* installed on your computer.
+First, check if you have **mysql** and **virtualenv** installed on your computer.
 
 Clone our repo:
 
