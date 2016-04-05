@@ -10,12 +10,3 @@ So far, the goals for v1.0.0 are:
 * Predict how many up/down votes a question is going to get after a given time interval
 * Predict when a question is going to be answered
 * Predict if a post is going to be blocked or removed
-
-
-## Summary 
-1. User installation
-* [Dev setup](https://github.com/aaamourao/StackAI/wiki/dev-setup)
-* Changelog
-  * Versions
-  * Road Map
-* Features under development
