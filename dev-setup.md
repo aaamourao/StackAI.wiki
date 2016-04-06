@@ -37,6 +37,12 @@ Install python requirements:
 > and we're working to solve that. __The recommended workaround is to install item
 > by item manually__
 
+## Download StackExchange data dump
+
+Download [StackExchange Data Dump](https://archive.org/details/stackexchange) from its official repository. You need to uncompress it and move its content to your root project folder.
+```
+mv stackexchange/ <root-project-cloned-path>/stackexchange/
+```
 ## Next steps
 
 - [x] Create *MySQL* database
