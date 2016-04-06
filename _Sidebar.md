@@ -7,4 +7,4 @@
 * [Changelog](https://github.com/aaamourao/StackAI/wiki/changelog)
   * [Versions](https://github.com/aaamourao/StackAI/wiki/versions)
   * [Road Map](https://github.com/aaamourao/StackAI/wiki/roadmap)
-* Features and bugs fix under development
+* [Features and bugs fix under development](https://github.com/aaamourao/StackAI/wiki/features)
