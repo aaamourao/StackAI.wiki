@@ -5,7 +5,7 @@
 
 The machine learning engine will be firstly implemented using [TensorFlow](https://www.tensorflow.org/) as a proof of concept. Later, the awesome [GNeural Network](https://www.gnu.org/software/gneuralnetwork/) will take its place as our **AI engine**. So we intend and encourage people to contribute to this [GNU](www.gnu.org) project.
 
-So far, the goals for v1.0.0 are: 
+So far, the goals for v1.0.0 are:
 
 * Predict how many up/down votes a question is going to get after a given time interval
 * Predict when a question is going to be answered
