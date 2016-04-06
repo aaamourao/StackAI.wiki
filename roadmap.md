@@ -11,5 +11,5 @@
 
 ##### Notes
 * tensorflow will only be used for proof of concept on version v1.0.0
-* gneural networks will foreseen for v3.0.0
+* gneural networks is foreseen for v3.0.0
 * v1.0.0 will not have a dynamic model. It is foreseen for v2.0.0

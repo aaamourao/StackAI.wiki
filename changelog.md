@@ -13,4 +13,4 @@
 
 For a complete changelog, check out our [Versions page](https://github.com/aaamourao/StackAI/wiki/changelog).
 
-To understand what we intend to reach, check out the [Road Map page](https://github.com/aaamourao/StackAI/wiki/roadmap)
+To understand what we intend to reach, check out the [Road Map page](https://github.com/aaamourao/StackAI/wiki/roadmap).
