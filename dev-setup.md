@@ -50,22 +50,13 @@ mv stackexchange/ <path-to-your-workspace>/stackexchange/
 Execute the following commands on your project path
 ```
 cd <path-to-your-workspace>/src
-python createDataBase
+python createDataBase.py
 ```
 Type the required passwords, and then run the following command for creating the tables
 ```
 python manage.py migrate
 ```
 
-You can type the following command for more information
-
-> under development ...
->
-> Help is incomplete
-
-```
-python manage.py help createDataBase
-```
 ## Load data into database
 Execute the following command (it can take hours):
 
