@@ -6,6 +6,7 @@ Please, do not forget to create issues for each feature or bug you're coding or 
 - [x] django apps
 - [x] models
 - [ ] command for loading data dump
+- [x] command for creating database 
 - [ ] template
 
 #### @vingarcia
