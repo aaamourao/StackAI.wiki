@@ -23,7 +23,7 @@ Run mysql
 ```
 mysql -u root -p
 ```
-and then type the following command on mysql terminal replacing <password> for your new mysql's root password
+and then type the following command on mysql terminal replacing < password > for your new mysql's root password
 ```
 mysql> alter user 'root'@'localhost' identified by '<password>';
 ```
