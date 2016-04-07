@@ -43,12 +43,57 @@ Install python requirements:
 
 Download [StackExchange Data Dump](https://archive.org/details/stackexchange) from its official repository. You need to uncompress it and move its content to your root project folder.
 ```
-mv stackexchange/ <root-project-cloned-path>/stackexchange/
+mv stackexchange/ <path-to-your-workspace>/stackexchange/
 ```
+
+## Create database
+Execute the following command on your project path
+```
+cd <path-to-your-workspace>/src
+python manage.py createDataBase
+```
+You can type the following command for more information
+
+> under development ...
+>
+> Help is incomplete
+
+```
+python manage.py help createDataBase
+```
+## Load data into database
+Execute the following command (it can take hours):
+
+> under development ...
+>
+> The command only loads Vote table
+
+```
+python manage.py loadDataBase
+```
+
+You can type the following command for more information
+
+> under development ...
+>
+> Help is incomplete
+
+```
+python manage.py help loadDataBase
+```
+
+### Hint
+
+For more information about implemented django commands type
+
+```
+python manage.py help
+```
+
 ## Next steps
 
 - [x] Create *MySQL* database
-- [ ] Load data into the database
+- [x] Load data into the database
 - [ ] Run development server
 - [ ] Training
 - [ ] Validation
