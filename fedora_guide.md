@@ -18,12 +18,12 @@ sudo dnf install https://dev.mysql.com/get/mysql57-community-release-fc23-7.noar
 ```
 sudo dnf install mysql-community-server
 ```
-#### 3. Start MySQL server and autostart on boot
+##### 3. Start MySQL server and autostart on boot
 ```
 sudo systemctl start mysqld.service
 sudo systemctl enable mysqld.service
 ```
-#### 4. Get generated root password
+##### 4. Get generated root password
 ```
 grep 'A temporary password is generated for root@localhost' /var/log/mysqld.log |tail -1
 ```
