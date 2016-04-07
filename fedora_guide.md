@@ -23,7 +23,7 @@ sudo dnf install mysql-community-server
 sudo systemctl start mysqld.service
 sudo systemctl enable mysqld.service
 ```
-### 4. Get generated root password
+#### 4. Get generated root password
 ```
 grep 'A temporary password is generated for root@localhost' /var/log/mysqld.log |tail -1
 ```
