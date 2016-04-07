@@ -36,5 +36,9 @@ pip install virtualenv
 ```
 sudo apt-get install p7zip-full
 ```
+#### **Missing instructions**
+* Install libxml2-dev
+* Install libxslt-dev
+
 ### You're ready
 Now you have all software requirements installed on your system. The other python libraries used on the project are only installed on your virtual environment.

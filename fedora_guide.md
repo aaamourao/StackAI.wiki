@@ -46,5 +46,13 @@ The same than Virtualenv
 ```
 sudo dnf install p7zip-15.09-9.fc23.x86_64
 ```
+#### Libxml2-devel
+```
+sudo dnf install libxml2-devel.x86_64
+```
+#### Libxslt-devel
+```
+sudo dnf install libxslt-devel.x86_64
+```
 ### You're ready
 Now you have all software requirements installed on your system. The other python libraries used on the project are only installed on your virtual environment.
