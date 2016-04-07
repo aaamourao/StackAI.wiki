@@ -6,7 +6,7 @@ First, check if you have the required software on your computer:
 * **virtualenv**
 * **p7zip**
 * **libxml2-devel**
-* **libxslt-devel
+* **libxslt-devel**
 
 There are an installation guide for [Fedora 22+](https://github.com/aaamourao/StackAI/wiki/fedora_guide) and for [Ubuntu](https://github.com/aaamourao/StackAI/wiki/ubuntu_guide).
 
