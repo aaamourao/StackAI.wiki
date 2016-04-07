@@ -32,7 +32,7 @@ Create a virtual enviroment:
 Install python requirements:
 
 ```
-   pip install requirements.txt
+   pip install -r requirements.txt
 ```
 > For some random reason, in some situations **pip** doesn't find
 > the version that satisfies the requirements on *requirements.txt*. It's a known issue,
