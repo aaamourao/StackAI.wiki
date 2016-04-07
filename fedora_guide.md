@@ -35,6 +35,11 @@ Type your password and then type the following command replacing << password >> 
 ```
 mysql> alter user 'root'@'localhost' identified by '<password>';
 ```
+##### 5. Install mysql developer library
+It's required install mysql-devel library
+```
+sudo dnf install mysql-devel
+```
 #### Virtualenv
 
 It's just a matter of installing it
