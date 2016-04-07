@@ -50,7 +50,7 @@ mv stackexchange/ <path-to-your-workspace>/stackexchange/
 Execute the following commands on your project path
 ```
 cd <path-to-your-workspace>/src
-python manage.py createDataBase
+python createDataBase
 ```
 Type the required passwords, and then run the following command for creating the tables
 ```
