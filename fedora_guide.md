@@ -31,7 +31,7 @@ and modify it
 ```
 mysql -u root -p
 ```
-Type your password and then type the following command replacing <password> for your new root password on MySQL terminal
+Type your password and then type the following command replacing <<password>> for your new root password on MySQL terminal
 ```
 mysql> alter user 'root'@'localhost' identified by '<password>';
 ```
