@@ -27,7 +27,7 @@ and then type the following command on mysql terminal replacing < password > for
 ```
 mysql> alter user 'root'@'localhost' identified by '<password>';
 ```
-##### 5. Install MySQL developer libraries
+##### 4. Install MySQL developer libraries
 ```
 sudo apt-get install libmysqlclient-dev
 ```
