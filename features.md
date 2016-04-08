@@ -10,3 +10,4 @@ Please, do not forget to create issues for each feature or bug you're coding or 
 - [ ] template
 
 #### @vingarcia
+- [ ] Create hook data algorithm
