@@ -18,4 +18,7 @@
 * basic wiki available
 
 ##### Known bugs:
- none yet.
+
+ * Issue #10 : The database can be inconsistent
+ * Issue #11 : Update models
+
