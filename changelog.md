@@ -8,8 +8,8 @@
 
 ##### Known bugs:
 
-Issue #10 : The database can be inconsistent
-Issue #11 : Update models
+1. Issue#10 : The database can be inconsistent
+* Issue#11 : Update models
 
 #### Notes
 
