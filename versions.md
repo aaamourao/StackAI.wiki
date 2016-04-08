@@ -1,5 +1,10 @@
 ## Versions
 
+### v0.0.5
+##### Key features
+- [ ] hook data for testing StackAI on StackExchange
+- [ ] tensor flow integration
+
 ### v0.0.2 - under development
 ##### Key features
 - [x] Django command for loading XMLs to MySQL
