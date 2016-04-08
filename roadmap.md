@@ -5,7 +5,7 @@
 - [x] django apps - v0.0.1
 - [ ] UI template - v0.0.2
 - [x] models - v0.0.1
-- [ ] command for loading data dump - v0.0.2
+- [x] command for loading data dump - v0.0.2
 - [x] command for creating database and configuration file - v0.0.2
 - [ ] tensorflow integration
 - [ ] basic machine learning algorithms integrated
