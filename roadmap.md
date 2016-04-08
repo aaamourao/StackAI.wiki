@@ -7,6 +7,7 @@
 - [x] models - v0.0.1
 - [x] command for loading data dump - v0.0.2
 - [x] command for creating database and configuration file - v0.0.2
+- [ ] hook data for testing StackAI on StackExchange
 - [ ] tensorflow integration
 - [ ] basic machine learning algorithms integrated
 
