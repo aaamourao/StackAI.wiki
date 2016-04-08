@@ -60,10 +60,6 @@ python manage.py migrate
 ## Load data into database
 Execute the following command (it can take hours):
 
-> under development ...
->
-> The command only loads Vote table
-
 ```
 python manage.py loadDataBase
 ```
