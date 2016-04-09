@@ -55,6 +55,8 @@ python createDataBase.py
 Type the required passwords, and then run the following command for creating the tables
 ```
 python manage.py migrate
+python manage.py makemigrations dataHandler
+python manage.py migrate dataHandler
 ```
 
 ## Load data into database
