@@ -22,8 +22,8 @@ tools already available to work with machine learning tasks.
 [TensorFlow][1] is a reliable and well known machine learning library that we
 will be using for our first version. Once everything works we plan to integrate StackAI with the awesome [GNeural Network][2] project replacing TensorFlow.
 
-[1]: "https://www.tensorflow.org/"
-[2]: "https://www.gnu.org/software/gneuralnetwork"
+[1]: https://www.tensorflow.org/
+[2]: https://www.gnu.org/software/gneuralnetwork
 
 **GNeural Network** is an interesting and efficient [GNU](www.gnu.org)
 machine learning engine written in C++. To integrate it with our project
@@ -37,7 +37,7 @@ We have built a Django interface to receive all dumped data from
 [StackExchange][3], add it to a database and provide a nice interface
 to manage it.
 
-[3]: "http://stackexchange.com/"
+[3]: http://stackexchange.com/
 
 ### Testing Tools
 
