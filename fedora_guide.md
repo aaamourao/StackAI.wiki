@@ -60,4 +60,4 @@ sudo dnf install libxml2-devel.x86_64
 sudo dnf install libxslt-devel.x86_64
 ```
 ### You're ready
-Now you have all software requirements installed on your system. The other python libraries used on the project are only installed on your virtual environment.
+Now you have all software requirements installed on your system. The other python libraries used on the project will be installed on your virtual environment.
