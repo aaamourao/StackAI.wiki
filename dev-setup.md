@@ -26,7 +26,7 @@ Create a virtual enviroment:
     source <path-to-ur-workspace>/venv/bin/activate
 ```
 > **.gitignore** file is set to ignore *venv* directory.
-> If you want, for any reason, to use other name, remember to add its name
+> If you want, for any reason, to use other name, remember of adding its name
 > to **.gitignore** before commiting.
 
 Install python requirements:
