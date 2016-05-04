@@ -1,7 +1,7 @@
 ### Fedora 22+
 
 >The following instructions are specific for Fedora 22+ systems. The commands
-> are for **Fedora 23 x86_64**, but it's just a matter of replacing the names
+> were tested on a **Fedora 23 x86_64** machine, but it's just a matter of replacing the names
 > when necessary. For other versions of Fedora, it's just a matter of googling
 > it, there are a lot of tutorials available.
 >
