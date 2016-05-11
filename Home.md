@@ -38,7 +38,7 @@ Networks** and at the same time contribute to it.
 
 Our goal is to use a deep neural network approach implemented with a SVM on the last label (seeking an accurate result) and use [Stack Exchange dumped data][4] for training it . This data set contains all data from all Stack Exchange apps, such as [Stack Overflow][5] and [Unix & Linux][6], on a 36GB of compressed XML files with all users' confidential data removed, such as name, address, telephone number, etc...
 
-The training will be implemented using **Genetic Algorithms** for finding a good region for using the **Descent Gradient algorithm**. It will avoid the Gradient Descent algorithm to converge to a local minimum.
+The training will be implemented using **Genetic Algorithms** for finding a good region to use the **Descent Gradient algorithm**. It will avoid the Gradient Descent algorithm to converge to a local minimum.
 
 [5]: http://stackoverflow.com/
 [6]: http://unix.stackexchange.com/
@@ -52,10 +52,10 @@ The crawler will allow us to use a [**Reinforcement Learning**][7] approach. It 
 ### Data Management
 
 We have built an app using the [Django micro-framework][3] for loading all [dumped data from
-Stack Exchange][4] on a database. It will also allow us to provide a nice interface
-to manage it and display the output of the algorithm. It will also allow us to change the data base manager when 
+Stack Exchange][4] on a database. It allows us to provide a nice interface
+to manage it and display the output of the algorithm. It will make easy to change the data base manager when 
 we think it's necessary and it will be also a contribution to the awesome 
-Django community, as we will implement this as an re-usable [Django app][8].
+Django community, as it will be implemented this as an re-usable [Django app][8].
 
 [3]: https://www.djangoproject.com/
 [8]: https://docs.djangoproject.com/en/1.9/intro/reusable-apps/
