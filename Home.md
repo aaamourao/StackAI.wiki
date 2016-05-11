@@ -38,6 +38,8 @@ Networks** and at the same time contribute to it.
 
 Our goal is to use a deep neural network approach with and a SVM on the last label (seeking an accurate result) and use [Stack Exchange dumped data][4] for training it . This data set contains all data from all Stack Exchange apps, such as [Stack Overflow][5] and [Unix & Linux][6], on a 36GB of compressed XML files with all user confidential data removed, such as name, address, telephone number, etc...
 
+The training will be implemented using **Genetic Algorithms** for finding a good region for using the **Descent Gradient algorithm**. It will avoid the Gradient Descent algorithm to converge to a local minimum.
+
 [5]: http://stackoverflow.com/
 [6]: http://unix.stackexchange.com/
 
